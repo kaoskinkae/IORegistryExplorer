@@ -1,0 +1,1396 @@
+{
+ "AddBookmarkSheet.nib": [
+  "6add4add7cf9d37b13dd392be6c29d17eaed8c12aa694fcefcb4fa5cc713845f",
+  [
+   [
+    12,
+    "NSContents",
+    "Cancelar",
+    125
+   ],
+   [
+    26,
+    "NSContents",
+    "Usar como marcador inicial en ventanas nuevas",
+    126
+   ],
+   [
+    53,
+    "NSContents",
+    "Añadir marcador",
+    127
+   ],
+   [
+    68,
+    "NSContents",
+    "Escribe el nombre del marcador",
+    128
+   ]
+  ]
+ ],
+ "BookmarksPanel.nib": [
+  "faa766601fe1727e59b30bdd5392cb4ae2952f5183bebb9dadd4313751d9e5b9",
+  [
+   [
+    25,
+    "NSWindowTitle",
+    "Marcadores",
+    203
+   ],
+   [
+    48,
+    "NSContents",
+    "Nombre",
+    204
+   ],
+   [
+    68,
+    "NSContents",
+    "Ruta",
+    205
+   ],
+   [
+    94,
+    "NSContents",
+    "Ir al marcador",
+    206
+   ],
+   [
+    104,
+    "NSContents",
+    "Usar por omisión",
+    207
+   ],
+   [
+    111,
+    "NSContents",
+    "Quitar valor por omisión",
+    208
+   ],
+   [
+    145,
+    "NSMarker",
+    "Ir al marcador seleccionado en la ventana activa del explorador.",
+    209
+   ],
+   [
+    149,
+    "NSMarker",
+    "Abrir las ventanas nuevas con el marcador por omisión seleccionado.",
+    210
+   ],
+   [
+    151,
+    "NSMarker",
+    "Abrir las ventanas nuevas con la entrada raíz seleccionada.",
+    211
+   ]
+  ]
+ ],
+ "Explorer.nib": [
+  "6935b5ae01372c29eff48a4f74c7e31dee538854fb605ca1e59d7ff476846c5f",
+  [
+   [
+    101,
+    "NSLabel",
+    "Columnas",
+    822
+   ],
+   [
+    117,
+    "NSLabel",
+    "Árbol",
+    823
+   ],
+   [
+    137,
+    "NSContents",
+    "Propiedad",
+    824
+   ],
+   [
+    143,
+    "NSContents",
+    "Tipo",
+    825
+   ],
+   [
+    147,
+    "NSContents",
+    "Valor",
+    826
+   ],
+   [
+    166,
+    "NSContents",
+    "Solo coincidencias",
+    827
+   ],
+   [
+    177,
+    "NSContents",
+    "Identificador del paquete",
+    828
+   ],
+   [
+    181,
+    "NSContents",
+    "Clase",
+    829
+   ],
+   [
+    187,
+    "NSPlaceholderString",
+    "Buscar",
+    830
+   ],
+   [
+    191,
+    "NSContents",
+    "buscar",
+    831
+   ],
+   [
+    208,
+    "NSContents",
+    "Herencia",
+    832
+   ],
+   [
+    215,
+    "NSContents",
+    "Claves de propiedad",
+    833
+   ],
+   [
+    219,
+    "NSContents",
+    "Nombre",
+    834
+   ],
+   [
+    245,
+    "NSContents",
+    "Estado",
+    835
+   ],
+   [
+    267,
+    "NSContents",
+    "Nombre",
+    836
+   ],
+   [
+    271,
+    "NSContents",
+    "Propiedad",
+    837
+   ],
+   [
+    277,
+    "NSContents",
+    "Valores de propiedad",
+    838
+   ],
+   [
+    299,
+    "NSContents",
+    "Ocupaciones:",
+    839
+   ],
+   [
+    307,
+    "NSContents",
+    "Activo",
+    840
+   ],
+   [
+    311,
+    "NSContents",
+    "Coincidente",
+    841
+   ],
+   [
+    315,
+    "NSContents",
+    "Registrado\n",
+    842
+   ],
+   [
+    319,
+    "NSContents",
+    "Retenciones:",
+    843
+   ],
+   [
+    338,
+    "NSContents",
+    "ID del paquete",
+    844
+   ],
+   [
+    346,
+    "NSContents",
+    "clase : superclase : superclase",
+    845
+   ],
+   [
+    354,
+    "NSContents",
+    "Nombre@Ubicación",
+    846
+   ],
+   [
+    422,
+    "NSContents",
+    "Herencia de clases:",
+    847
+   ],
+   [
+    427,
+    "NSContents",
+    "ID del paquete:",
+    848
+   ],
+   [
+    451,
+    "NSTitle",
+    "Menú",
+    849
+   ],
+   [
+    454,
+    "NSTitle",
+    "Búsquedas recientes",
+    850
+   ],
+   [
+    459,
+    "NSTitle",
+    "Elemento",
+    851
+   ],
+   [
+    462,
+    "NSTitle",
+    "Borrar búsquedas recientes",
+    852
+   ],
+   [
+    464,
+    "NSTitle",
+    "Vacío",
+    853
+   ],
+   [
+    489,
+    "NSContents",
+    "Propiedad:",
+    854
+   ],
+   [
+    493,
+    "NSContents",
+    "Opciones de búsqueda",
+    855
+   ],
+   [
+    497,
+    "NSContents",
+    "número de coincidencias",
+    856
+   ],
+   [
+    539,
+    "NSTitle",
+    "Menú",
+    857
+   ],
+   [
+    541,
+    "NSTitle",
+    "Mostrar extensión en el Finder",
+    858
+   ],
+   [
+    569,
+    "NSMarker",
+    "Escribe el nombre de la propiedad cuyo valor quieras ver en la tabla inferior.",
+    859
+   ],
+   [
+    573,
+    "NSMarker",
+    "Escribe el nombre de la propiedad cuyo valor quieras ver en la tabla inferior.",
+    860
+   ],
+   [
+    575,
+    "NSMarker",
+    "Buscar por clave y valor de propiedad (solo cadenas).",
+    861
+   ],
+   [
+    577,
+    "NSMarker",
+    "Buscar por valor (solo cadenas).",
+    862
+   ],
+   [
+    579,
+    "NSMarker",
+    "Buscar por clase sin incluir superclases.",
+    863
+   ],
+   [
+    581,
+    "NSMarker",
+    "Buscar por clase y superclases.",
+    864
+   ],
+   [
+    583,
+    "NSMarker",
+    "Buscar por nombre en cualquier plano.",
+    865
+   ],
+   [
+    585,
+    "NSMarker",
+    "Buscar por el ID del paquete que implementa las entradas.",
+    866
+   ],
+   [
+    587,
+    "NSMarker",
+    "Buscar por nombre de propiedad.",
+    867
+   ],
+   [
+    589,
+    "NSMarker",
+    "Busca por estado con registered, matched, active, busy, new o terminated, o sus negaciones.",
+    868
+   ],
+   [
+    591,
+    "NSMarker",
+    "Muestra los objetos encontrados por nombre, sin distinguir planos, y el valor de la propiedad indicada arriba.",
+    869
+   ],
+   [
+    593,
+    "NSMarker",
+    "Ocultar las entradas que no coincidan ni conduzcan a una coincidencia.",
+    870
+   ]
+  ]
+ ],
+ "Localizable.strings": [
+  "b478f5541cef5adcf6e8de6a2876f5e2b68c8a55a84bb478cf70479fb00086ee",
+  {
+   "1": " (herencia completa no disponible)",
+   "2": " (requiere actualización)",
+   "5": "%1$@ de %2$ld valor",
+   "6": "%1$@ de %2$ld valores",
+   "7": "%ld valor",
+   "8": "%ld valores",
+   "9": "de %ld bytes",
+   "10": "%1$lu caracteres %2$@",
+   "11": "%lu bytes en hexadecimal con el orden de bytes del equipo",
+   "12": "%lu bytes interpretados como",
+   "13": "%1$lu bytes interpretados como %2$lu cadenas en MacRoman",
+   "14": "%lu bytes interpretados como una cadena en MacRoman",
+   "15": "%lu objeto coincide",
+   "16": "%lu objetos coinciden",
+   "17": "Número de %lu bytes como",
+   "18": "Número de %lu bytes en el orden de bytes nativo",
+   "19": "(Ningún objeto seleccionado)",
+   "20": "(Tipo de valor desconocido)",
+   "21": "(los bytes incompletos del final se muestran como «…»)",
+   "22": "(valor numérico no válido)",
+   "23": "(ningún objeto seleccionado)",
+   "24": "Entero de 16 bits",
+   "25": "Enteros de 16 bits",
+   "26": "Entero de 32 bits",
+   "27": "Enteros de 32 bits",
+   "28": "Entero de 64 bits",
+   "29": "Enteros de 64 bits",
+   "30": "Entero de 8 bits",
+   "31": "Enteros de 8 bits",
+   "32": "< – No se pueden convertir los datos con la codificación elegida – >",
+   "33": "Caracteres ASCII",
+   "34": "Matriz",
+   "35": "Automático",
+   "36": "Booleano",
+   "37": "Caracteres",
+   "38": "No se ha podido acceder a IORegistry.",
+   "39": "Personalizar lista de codificaciones…",
+   "40": "Datos",
+   "41": "Datos de %ld bytes",
+   "42": "Datos de 1 byte",
+   "43": "Diccionario",
+   "44": "Detectado: %1$@ %2$@",
+   "45": "Falso",
+   "46": "Error fatal",
+   "47": "Ocultar todos los marcadores",
+   "48": "Ocultar opciones de búsqueda",
+   "49": "Ocultar panel de formato de propiedades",
+   "50": "Ocultar objetos finalizados",
+   "51": "Varias coincidencias para la ruta",
+   "52": "Nuevo marcador",
+   "53": "Nueva ventana del explorador",
+   "54": "Nueva ventana del visor",
+   "55": "Nueva ventana del visor para «%@»",
+   "56": "Sin búsqueda",
+   "57": "Cadena ASCII terminada en NUL",
+   "58": "Número",
+   "59": "Aceptar",
+   "60": "Propiedad",
+   "61": "Salir",
+   "62": "Definir intervalo de actualización…",
+   "63": "Mostrar todos los marcadores",
+   "64": "Mostrar opciones de búsqueda",
+   "65": "Mostrar panel de formato de propiedades",
+   "66": "Mostrar objetos finalizados",
+   "67": "Cadena",
+   "68": "Finalizado: %1$@ %2$@",
+   "69": "El archivo está guardado en un formato antiguo incompatible con esta versión de la aplicación.",
+   "70": "Se seleccionará el primer objeto que coincida con la ruta",
+   "71": "Actualización periódica",
+   "72": "Actualización periódica…",
+   "73": "Verdadero",
+   "74": "Desconocido",
+   "75": "Actualizado: %1$@ %2$@",
+   "76": "Ajustes personalizados",
+   "77": "Ajustes por omisión",
+   "78": "Ajustes compartidos",
+   "79": "Mostrar los datos y números de la propiedad %@ seleccionada como:",
+   "80": "Mostrar los datos y números de la entrada seleccionada como:",
+   "81": "Mostrar la propiedad %@ seleccionada como:",
+   "84": "binario",
+   "88": "orden nativo",
+   "90": "el registro ha cambiado",
+   "91": "con signo",
+   "92": "sin signo",
+   "93": "estaba desactualizado"
+  }
+ ],
+ "MainMenu.nib": [
+  "655ec135570eb83f0724907a9f7aa53a53d3b567ae6bb1cea859432410c37a22",
+  [
+   [
+    17,
+    "NSTitle",
+    "Marcadores",
+    578
+   ],
+   [
+    20,
+    "NSTitle",
+    "Mostrar todos los marcadores",
+    579
+   ],
+   [
+    30,
+    "NSTitle",
+    "Añadir marcador…",
+    580
+   ],
+   [
+    44,
+    "NSTitle",
+    "Mostrar panel de formato de propiedades…",
+    581
+   ],
+   [
+    45,
+    "NSTitle",
+    "Ventana",
+    582
+   ],
+   [
+    50,
+    "NSTitle",
+    "Traer todo al frente",
+    583
+   ],
+   [
+    55,
+    "NSTitle",
+    "Minimizar",
+    584
+   ],
+   [
+    60,
+    "NSTitle",
+    "Acerca de IORegistryExplorer",
+    585
+   ],
+   [
+    65,
+    "NSTitle",
+    "Abrir…",
+    586
+   ],
+   [
+    66,
+    "NSTitle",
+    "Archivo",
+    587
+   ],
+   [
+    71,
+    "NSTitle",
+    "Cerrar",
+    588
+   ],
+   [
+    76,
+    "NSTitle",
+    "Guardar",
+    589
+   ],
+   [
+    81,
+    "NSTitle",
+    "Nuevo explorador",
+    590
+   ],
+   [
+    86,
+    "NSTitle",
+    "Ayuda de IORegistryExplorer",
+    591
+   ],
+   [
+    92,
+    "NSTitle",
+    "Vaciar menú",
+    592
+   ],
+   [
+    97,
+    "NSTitle",
+    "Preferencias…",
+    593
+   ],
+   [
+    104,
+    "NSTitle",
+    "Ocultar IORegistryExplorer",
+    594
+   ],
+   [
+    109,
+    "NSTitle",
+    "Salir de IORegistryExplorer",
+    595
+   ],
+   [
+    114,
+    "NSTitle",
+    "Ocultar el resto",
+    596
+   ],
+   [
+    118,
+    "NSTitle",
+    "Mostrar todo",
+    597
+   ],
+   [
+    122,
+    "NSTitle",
+    "Buscar…",
+    598
+   ],
+   [
+    128,
+    "NSTitle",
+    "Ir a la selección",
+    599
+   ],
+   [
+    133,
+    "NSTitle",
+    "Copiar",
+    600
+   ],
+   [
+    139,
+    "NSTitle",
+    "Deshacer",
+    601
+   ],
+   [
+    144,
+    "NSTitle",
+    "Cortar",
+    602
+   ],
+   [
+    149,
+    "NSTitle",
+    "Usar selección para buscar",
+    603
+   ],
+   [
+    154,
+    "NSTitle",
+    "Buscar anterior en cualquier plano",
+    604
+   ],
+   [
+    159,
+    "NSTitle",
+    "Eliminar",
+    605
+   ],
+   [
+    163,
+    "NSTitle",
+    "Buscar siguiente",
+    606
+   ],
+   [
+    168,
+    "NSTitle",
+    "Pegar",
+    607
+   ],
+   [
+    173,
+    "NSTitle",
+    "Seleccionar todo",
+    608
+   ],
+   [
+    178,
+    "NSTitle",
+    "Rehacer",
+    609
+   ],
+   [
+    187,
+    "NSTitle",
+    "Árbol",
+    610
+   ],
+   [
+    188,
+    "NSTitle",
+    "Visualización",
+    611
+   ],
+   [
+    193,
+    "NSTitle",
+    "Contraer todo",
+    612
+   ],
+   [
+    200,
+    "NSTitle",
+    "Ir a la ruta…",
+    613
+   ],
+   [
+    201,
+    "NSTitle",
+    "Ir",
+    614
+   ],
+   [
+    206,
+    "NSTitle",
+    "Ruta anterior",
+    615
+   ],
+   [
+    211,
+    "NSTitle",
+    "Expandir todo",
+    616
+   ],
+   [
+    216,
+    "NSTitle",
+    "Columnas",
+    617
+   ],
+   [
+    220,
+    "NSTitle",
+    "Padre",
+    618
+   ],
+   [
+    224,
+    "NSTitle",
+    "Ruta siguiente en cualquier plano",
+    619
+   ],
+   [
+    229,
+    "NSTitle",
+    "Ruta anterior en cualquier plano",
+    620
+   ],
+   [
+    233,
+    "NSTitle",
+    "Mostrar kext en el Finder",
+    621
+   ],
+   [
+    238,
+    "NSTitle",
+    "Buscar siguiente en cualquier plano",
+    622
+   ],
+   [
+    242,
+    "NSTitle",
+    "Buscar anterior",
+    623
+   ],
+   [
+    246,
+    "NSTitle",
+    "Mostrar opciones de búsqueda",
+    624
+   ],
+   [
+    251,
+    "NSTitle",
+    "Ruta siguiente",
+    625
+   ],
+   [
+    255,
+    "NSTitle",
+    "Contraer salvo la selección",
+    626
+   ],
+   [
+    259,
+    "NSTitle",
+    "Mostrar objetos finalizados",
+    627
+   ],
+   [
+    264,
+    "NSTitle",
+    "Hermano siguiente",
+    628
+   ],
+   [
+    268,
+    "NSTitle",
+    "Hermano anterior",
+    629
+   ],
+   [
+    272,
+    "NSTitle",
+    "Primer hijo",
+    630
+   ],
+   [
+    276,
+    "NSTitle",
+    "Guardar una copia como…",
+    631
+   ],
+   [
+    280,
+    "NSTitle",
+    "Nueva ventana para «Sin título»…",
+    632
+   ],
+   [
+    285,
+    "NSTitle",
+    "Actualizar ahora",
+    633
+   ],
+   [
+    286,
+    "NSTitle",
+    "Registro",
+    634
+   ],
+   [
+    291,
+    "NSTitle",
+    "Eliminar objetos finalizados",
+    635
+   ],
+   [
+    296,
+    "NSTitle",
+    "Actualización automática",
+    636
+   ],
+   [
+    300,
+    "NSTitle",
+    "Actualización periódica…",
+    637
+   ],
+   [
+    304,
+    "NSTitle",
+    "Guardar como…",
+    638
+   ],
+   [
+    312,
+    "NSMarker",
+    "Actualizar las ventanas del registro en vivo al detectar ciertos cambios globales.",
+    639
+   ],
+   [
+    316,
+    "NSMarker",
+    "Actualizar el registro en vivo a intervalos para detectar cambios en las relaciones entre objetos o en sus propiedades.",
+    640
+   ],
+   [
+    318,
+    "NSMarker",
+    "Eliminar los objetos finalizados del estado guardado del registro.",
+    641
+   ],
+   [
+    320,
+    "NSMarker",
+    "Actualizar toda la vista del registro de este documento.",
+    642
+   ],
+   [
+    334,
+    "NSTitle",
+    "Servicios",
+    643
+   ],
+   [
+    344,
+    "NSTitle",
+    "Archivo",
+    644
+   ],
+   [
+    348,
+    "NSTitle",
+    "Abrir recientes",
+    645
+   ],
+   [
+    355,
+    "NSTitle",
+    "Edición",
+    646
+   ],
+   [
+    362,
+    "NSTitle",
+    "Buscar",
+    647
+   ],
+   [
+    369,
+    "NSTitle",
+    "Registro",
+    648
+   ],
+   [
+    374,
+    "NSTitle",
+    "Visualización",
+    649
+   ],
+   [
+    380,
+    "NSTitle",
+    "Ir",
+    650
+   ],
+   [
+    386,
+    "NSTitle",
+    "Marcadores",
+    651
+   ],
+   [
+    388,
+    "NSTitle",
+    "Ventana",
+    652
+   ],
+   [
+    396,
+    "NSTitle",
+    "Ayuda",
+    653
+   ]
+  ]
+ ],
+ "PathSheetDialog.nib": [
+  "ef8ae9543c98bad06e443fc93720cc1aa344f6d023325d19c307bc5876e0dbd7",
+  [
+   [
+    12,
+    "NSContents",
+    "Cancelar",
+    110
+   ],
+   [
+    41,
+    "NSContents",
+    "Ir a la ruta",
+    111
+   ],
+   [
+    56,
+    "NSContents",
+    "Ir a la ruta:",
+    112
+   ]
+  ]
+ ],
+ "PreferencesPanel.nib": [
+  "9fc45695c2802d30d47853c455b5facc01e1d8498da8fa6a014ea670128920ad",
+  [
+   [
+    12,
+    "NSContents",
+    "Actualización automática",
+    425
+   ],
+   [
+    34,
+    "NSTitle",
+    "(Ninguno)",
+    426
+   ],
+   [
+    114,
+    "NSContents",
+    "Actualizar cada XXXXX segundos",
+    427
+   ],
+   [
+    121,
+    "NSContents",
+    "Vista en árbol",
+    428
+   ],
+   [
+    125,
+    "NSContents",
+    "Vista en columnas",
+    429
+   ],
+   [
+    158,
+    "NSContents",
+    "Solo coincidencias",
+    430
+   ],
+   [
+    162,
+    "NSContents",
+    "ID del paquete",
+    431
+   ],
+   [
+    173,
+    "NSContents",
+    "Clase",
+    432
+   ],
+   [
+    177,
+    "NSContents",
+    "Herencia",
+    433
+   ],
+   [
+    181,
+    "NSContents",
+    "Claves de propiedad",
+    434
+   ],
+   [
+    185,
+    "NSContents",
+    "Nombre",
+    435
+   ],
+   [
+    191,
+    "NSContents",
+    "Valores de propiedad",
+    436
+   ],
+   [
+    193,
+    "NSContents",
+    "Estado",
+    437
+   ],
+   [
+    219,
+    "NSContents",
+    "Plano del registro:",
+    438
+   ],
+   [
+    225,
+    "NSContents",
+    "Ir al marcador:",
+    439
+   ],
+   [
+    231,
+    "NSLabel",
+    "Visualización",
+    440
+   ],
+   [
+    234,
+    "NSLabel",
+    "Buscar",
+    441
+   ],
+   [
+    247,
+    "NSContents",
+    "Selecciona al menos una opción para buscar.",
+    442
+   ],
+   [
+    251,
+    "NSLabel",
+    "Actualizar",
+    443
+   ],
+   [
+    256,
+    "NSContents",
+    "La actualización automática detecta los cambios de ocupación global, registro y coincidencia de objetos. Para detectar cambios en las relaciones entre objetos o en sus atributos, actualiza manualmente o a intervalos.",
+    444
+   ],
+   [
+    265,
+    "NSWindowTitle",
+    "Preferencias de IORegistryExplorer",
+    445
+   ],
+   [
+    275,
+    "NSContents",
+    "Ajustes para las nuevas ventanas del explorador:",
+    446
+   ],
+   [
+    297,
+    "NSMarker",
+    "Actualizar las ventanas del registro en vivo al detectar ciertos cambios globales.",
+    447
+   ],
+   [
+    301,
+    "NSMarker",
+    "Actualizar las ventanas del registro en vivo con el intervalo indicado.",
+    448
+   ],
+   [
+    303,
+    "NSMarker",
+    "Buscar por clave y valor de propiedad (solo cadenas).",
+    449
+   ],
+   [
+    305,
+    "NSMarker",
+    "Buscar por valor (solo cadenas).",
+    450
+   ],
+   [
+    307,
+    "NSMarker",
+    "Buscar por clase sin incluir superclases.",
+    451
+   ],
+   [
+    309,
+    "NSMarker",
+    "Buscar por clase y superclases.",
+    452
+   ],
+   [
+    311,
+    "NSMarker",
+    "Buscar por nombre en cualquier plano.",
+    453
+   ],
+   [
+    313,
+    "NSMarker",
+    "Buscar por el ID del paquete que implementa las entradas.",
+    454
+   ],
+   [
+    315,
+    "NSMarker",
+    "Buscar por nombre de propiedad.",
+    455
+   ],
+   [
+    317,
+    "NSMarker",
+    "Busca por estado con las palabras registered, matched, active o busy, o sus negaciones.",
+    456
+   ],
+   [
+    319,
+    "NSMarker",
+    "Ocultar las entradas que no coincidan ni conduzcan a una coincidencia.",
+    457
+   ]
+  ]
+ ],
+ "PropertyFormatPanel.nib": [
+  "4674ac3bcb24457d86232fba83557a7d13f96f6fff51c29407bfd746e81bd50c",
+  [
+   [
+    9,
+    "NSTitle",
+    "Borrar ajustes del contenido",
+    365
+   ],
+   [
+    25,
+    "NSTitle",
+    "Borrar ajustes de todas las subclases conocidas",
+    366
+   ],
+   [
+    30,
+    "NSTitle",
+    "Usar ajustes por omisión",
+    367
+   ],
+   [
+    35,
+    "NSTitle",
+    "Borrar ajustes personalizados",
+    368
+   ],
+   [
+    48,
+    "NSTitle",
+    "Acción",
+    369
+   ],
+   [
+    61,
+    "NSContents",
+    "Automático",
+    370
+   ],
+   [
+    83,
+    "NSContents",
+    "Binario",
+    371
+   ],
+   [
+    114,
+    "NSContents",
+    "Orden de bytes nativo",
+    372
+   ],
+   [
+    146,
+    "NSContents",
+    "Sin propiedades seleccionadas. Ajustes por omisión (para propiedades sin ajustes específicos).",
+    373
+   ],
+   [
+    155,
+    "NSWindowTitle",
+    "Formato de propiedad",
+    374
+   ],
+   [
+    165,
+    "NSContents",
+    "Enteros de 8 bits",
+    375
+   ],
+   [
+    167,
+    "NSContents",
+    "Enteros de 16 bits",
+    376
+   ],
+   [
+    169,
+    "NSContents",
+    "Enteros de 32 bits",
+    377
+   ],
+   [
+    172,
+    "NSContents",
+    "Enteros de 64 bits",
+    378
+   ],
+   [
+    174,
+    "NSContents",
+    "Caracteres",
+    379
+   ],
+   [
+    182,
+    "NSContents",
+    "Sin signo",
+    380
+   ],
+   [
+    185,
+    "NSContents",
+    "Con signo",
+    381
+   ],
+   [
+    212,
+    "NSContents",
+    "Usar con",
+    382
+   ],
+   [
+    216,
+    "NSContents",
+    "y subclases.",
+    383
+   ],
+   [
+    253,
+    "NSMarker",
+    "Cambiar los ajustes de las propiedades seleccionadas o relacionadas.",
+    384
+   ],
+   [
+    257,
+    "NSMarker",
+    "El modo automático muestra los números en hexadecimal y los datos en hexadecimal o como cadena ASCII si parecen texto.",
+    385
+   ],
+   [
+    259,
+    "NSMarker",
+    "Quitar los ajustes personalizados de los números y datos del diccionario o matriz seleccionados.",
+    386
+   ],
+   [
+    261,
+    "NSMarker",
+    "Quitar los ajustes de todas las subclases de la clase seleccionada, incluidas las que no figuran en el menú.",
+    387
+   ],
+   [
+    263,
+    "NSMarker",
+    "Volver a los ajustes compartidos o por omisión para la propiedad o entrada seleccionada.",
+    388
+   ],
+   [
+    265,
+    "NSMarker",
+    "Los ajustes se aplican a esta clase y a las subclases sin ajustes propios.",
+    389
+   ],
+   [
+    267,
+    "NSMarker",
+    "Aplicar estos ajustes por omisión a todos los números y datos sin ajustes propios.",
+    390
+   ]
+  ]
+ ],
+ "RexError.strings": [
+  "e1b7d92b94a8d7ee5d907439eb062840591dbd7bb04a86b2092acd355b37b492",
+  {
+   "0": "No se puede leer el documento de IORegistryExplorer porque está dañado.",
+   "1": "El documento se creó con una versión anterior de IORegistryExplorer y esta versión no puede abrirlo.",
+   "2": "El documento se creó con una versión posterior de IORegistryExplorer y esta versión no puede abrirlo.",
+   "3": "Parece que está dañado.",
+   "4": "El formato es demasiado antiguo para esta versión de IORegistryExplorer.",
+   "5": "El formato es demasiado reciente para esta versión de IORegistryExplorer."
+  }
+ ],
+ "SelectEncodingsPanel.nib": [
+  "161d7f50a3154eed29b51596831428c69440132d28a211c935b02da90bedbb39",
+  [
+   [
+    61,
+    "NSContents",
+    "Seleccionar todo",
+    153
+   ],
+   [
+    72,
+    "NSContents",
+    "Borrar todo",
+    154
+   ],
+   [
+    79,
+    "NSContents",
+    "Restablecer",
+    155
+   ],
+   [
+    86,
+    "NSWindowTitle",
+    "Personalizar codificaciones",
+    156
+   ],
+   [
+    109,
+    "NSContents",
+    "Activa las codificaciones de texto que quieras utilizar.",
+    157
+   ]
+  ]
+ ],
+ "TimedUpdateSheet.nib": [
+  "b47709aa368def7192f6f11b8c43b2da23fc0911c6079feec672a7e1bc9720a2",
+  [
+   [
+    12,
+    "NSContents",
+    "Cancelar",
+    147
+   ],
+   [
+    78,
+    "NSContents",
+    "Aplicar",
+    148
+   ],
+   [
+    93,
+    "NSContents",
+    "Actualizar cada XXXXX segundos.",
+    149
+   ]
+  ]
+ ]
+}
