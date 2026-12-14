@@ -1,8 +1,8 @@
-# IORegistryExplorer in Spanish
+# IORegistryExplorer
 
 **Apple** created IORegistryExplorer and its interface. This independent community translation supports **3.0.2 (build 14)**. Apple has not endorsed this project.
 
-[Descargar ZIP](https://github.com/kaoskinkae/IORegistryExplorer-es/archive/refs/heads/main.zip) · [Instalación en castellano](INSTALACION.md) · [Versions and Tahoe crash notes](https://github.com/kaoskinkae/IORegistryExplorer-Info)
+[Release 3.0.2-beta1](https://github.com/kaoskinkae/IORegistryExplorer/releases/tag/v3.0.2-beta1) · [Download ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip) · [Instalación en castellano](INSTALACION.md) · [Versions and Tahoe crash notes](https://github.com/kaoskinkae/IORegistryExplorer-Info)
 
 ## Beta 1 · 13 December 2026
 
@@ -23,6 +23,6 @@ The ZIP contains Spanish text and a Python script. You supply the Apple applicat
 
 **Apple** owns the original software and resources. [utopia-team](https://github.com/utopia-team/IORegistryExplorer) maintains an archive of earlier packages. This repository distributes the community translation instructions and generator only.
 
-[Report a translation issue](https://github.com/kaoskinkae/IORegistryExplorer-es/issues/new) with the menu name and suggested wording. Please omit personal details and registry dumps.
+[Report a translation issue](https://github.com/kaoskinkae/IORegistryExplorer/issues/new) with the menu name and suggested wording. Please omit personal details and registry dumps.
 
 <sub>Spanish localization and testing · [kaoskinkae](https://github.com/kaoskinkae)</sub>
